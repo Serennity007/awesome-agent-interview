@@ -15,7 +15,6 @@
 [![Repos](https://img.shields.io/badge/精选仓库-162-00d4ff?style=flat-square)](docs/repo-index.md)
 [![Papers](https://img.shields.io/badge/论文-64-7c5cff?style=flat-square)](docs/papers.md)
 [![Designs](https://img.shields.io/badge/系统设计-14-7c5cff?style=flat-square)](docs/questions/12-system-design.md)
-[![Stars](https://img.shields.io/github/stars/Serennity007/awesome-agent-interview?style=flat-square&color=00d4ff)](https://github.com/Serennity007/awesome-agent-interview/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/Serennity007/awesome-agent-interview?style=flat-square&color=8b5cf6)](https://github.com/Serennity007/awesome-agent-interview/commits/main)
 
 > **100 个标签页，3 天后面试，1 个仓库。**

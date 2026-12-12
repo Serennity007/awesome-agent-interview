@@ -15,7 +15,6 @@
 [![Repos](https://img.shields.io/badge/repos-162-00d4ff?style=flat-square)](docs/repo-index.md)
 [![Papers](https://img.shields.io/badge/papers-64-7c5cff?style=flat-square)](docs/papers.md)
 [![Designs](https://img.shields.io/badge/system_designs-14-7c5cff?style=flat-square)](docs/questions/12-system-design.md)
-[![Stars](https://img.shields.io/github/stars/Serennity007/awesome-agent-interview?style=flat-square&color=00d4ff)](https://github.com/Serennity007/awesome-agent-interview/stargazers)
 
 > **100 タブ → 1 リポジトリ。**
 >
