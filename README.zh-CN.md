@@ -11,6 +11,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-22c55e?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-8b5cf6?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Serennity007/awesome-agent-interview?style=flat-square&color=22c55e&label=release)](https://github.com/Serennity007/awesome-agent-interview/releases)
 [![Questions](https://img.shields.io/badge/题目-242-00d4ff?style=flat-square)](docs/question-bank.md)
 [![Repos](https://img.shields.io/badge/精选仓库-162-00d4ff?style=flat-square)](docs/repo-index.md)
 [![Papers](https://img.shields.io/badge/论文-64-7c5cff?style=flat-square)](docs/papers.md)
@@ -291,6 +292,7 @@ while not done:
 ## 致谢
 
 本仓库是索引/整理，版权归原作者所有。Star 数来自 GitHub API，每周刷新。感谢所有被收录仓库的维护者。
+
 
 
 

@@ -11,6 +11,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-22c55e?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-8b5cf6?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Serennity007/awesome-agent-interview?style=flat-square&color=22c55e&label=release)](https://github.com/Serennity007/awesome-agent-interview/releases)
 [![Questions](https://img.shields.io/badge/questions-242-00d4ff?style=flat-square)](docs/question-bank.md)
 [![Repos](https://img.shields.io/badge/repos-162-00d4ff?style=flat-square)](docs/repo-index.md)
 [![Papers](https://img.shields.io/badge/papers-64-7c5cff?style=flat-square)](docs/papers.md)
@@ -237,6 +238,7 @@ while not done:
 ## 謝辞
 
 本リポジトリはキュレーションであり、著作権は各原作者に帰属します。Star 数は GitHub API から取得し、週次で更新しています。
+
 
 
 
