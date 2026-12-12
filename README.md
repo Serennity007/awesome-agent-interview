@@ -249,7 +249,7 @@ Each scenario includes requirements, architecture, data model, trade-offs, failu
 - You want one place for questions, repos, papers and system designs.
 - You want it to keep getting better.
 
-**Star it, then open the [36 must-know questions](docs/question-bank.md#must-know).** That is the fastest path from “I read a lot” to “I can answer.”
+**Star it, then open the [36 must-know questions](docs/question-bank.md#must-know).** That is the fastest path from “I read a lot” to “I can answer.” Then send it to one friend with an interview coming up.
 
 ---
 
@@ -266,6 +266,7 @@ If this saved you time, please ⭐ the repo. It helps more candidates find it.
 ## Acknowledgements
 
 This is a curated index; all rights belong to the original authors. Star counts are fetched from the GitHub API and refreshed weekly. Thanks to every maintainer whose work is listed here.
+
 
 
 
