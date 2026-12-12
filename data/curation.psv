@@ -1,0 +1,163 @@
+repo|category|level|lang|note_zh|why_zh
+wdndev/llm_interview_note|interview|core|zh|15k 星大模型面试笔记，覆盖 Transformer、RAG、微调、推理与 Agent|中文 LLM 面试第一入口，题目和答案都成体系
+adongwanai/AgentGuide|interview|core|zh|Agent 开发指南 + 1.2 万道大模型面试题，覆盖 Harness、上下文工程、RAG、MCP、Agentic RL|2026 年最完整的 Agent 求职路线之一
+luhengshiwo/LLMForEverybody|interview|core|zh|面向春招秋招的大模型知识库，用大白话讲清面试考点|适合非科班快速补齐 LLM 基础
+didilili/ai-agents-from-zero|interview|core|zh|从 0 到企业级 Agent 的速成路线，含 LangChain、LangGraph、Coze、Dify、MCP 与面试题库|项目与面试一体，适合应用开发岗
+WeThinkIn/AIGC-Interview-Book|interview|core|zh|AIGC、LLM、Agent 算法工程师面试资源平台，覆盖 CV、NLP、RL 与具身智能|算法岗八股覆盖面极广
+bcefghj/ai-agent-interview-guide|interview|core|zh|200+ Agent 面试题、企业级项目、简历模板与 STAR 面试稿|从简历到终面的一站式攻略
+km1994/LLMs_interview_notes|interview|advanced|zh|经典 LLM 算法岗面试题整理，偏原理与八股|适合第二轮查漏补缺
+aceliuchanghong/FAQ_Of_LLM_Interview|interview|advanced|zh|大模型算法岗常见问题与概念解析，附参考答案|概念题快速复习
+youngyangyang04/llm-master|interview|advanced|zh|LLM 全栈学习路线与中文教程，覆盖 Prompt、RAG、Agent、MCP、微调与部署|路线清晰，适合系统补课
+jackaduma/awesome_LLMs_interview_notes|interview|optional|zh|LLM 面试笔记与参考答案合集|补充题库
+ranxi2001/zero2Agent|interview|core|zh|面向大厂 Agent 研发岗的教程网站，含技术路线与面试八股|直接对标 Agent 研发岗位
+Lau-Jonathan/LLM-Agent-Interview-Guide|interview|core|zh|大模型与 Agent 面试八股文完全指南|题目新，Agent 味足
+Zchary1106/agent-interview-hub|interview|advanced|zh|AI Agent 工程师面试资料库，含大厂面经、岗位要求与高频题|看真实岗位在问什么
+guocong-bincai/ai-interview-guide|interview|advanced|zh|AI 应用、Agent、RAG、FDE 岗位面试宝典|FDE 岗位资料稀缺
+BigKunLun/Agent-Interview-100|interview|advanced|zh|Agent 面试 100 题，覆盖架构、RAG、工具、多 Agent、记忆、评估、安全与部署|100 题结构完整，适合自测
+khangich/machine-learning-interview|interview|core|en|FAANG ML 面试经验与题目，含真实 offer 复盘|英文 ML 面试经典
+alirezadir/AIMLInterviews|interview|core|en|生成式 AI、Agentic AI、多模态 AI 面试综合指南|覆盖面广，适合英文面试
+amitshekhariitbhu/ai-engineering-interview-questions|interview|core|en|AI Engineering 面试速查表，题目加答案|应用工程岗高频
+pallavi-shekhar/ai-engineering-interview-questions-company-wise|interview|advanced|en|按顶级 AI 公司分类的 AI 工程面试题|按公司刷题
+Devinterview-io/llms-interview-questions|interview|advanced|en|100+ LLM 面试题与答案，面向 2026 面试|英文题库补充
+KalyanKS-NLP/LLM-Interview-Questions-and-Answers-Hub|interview|advanced|en|100+ LLM 面试题与答案|简洁问答
+KalyanKS-NLP/RAG-Interview-Questions-and-Answers-Hub|interview|advanced|en|100+ RAG 面试题与答案|RAG 专项
+ombharatiya/AI-Engineer-Interview-Questions|interview|optional|en|AI Engineer 与 LLM Engineer 面试题及准备路线|入门友好
+chiphuyen/ml-interviews-book|interview|advanced|en|Chip Huyen 的机器学习面试书配套资源|系统设计加 ML 基础
+donnemartin/system-design-primer|interview|core|en|系统设计面试圣经，含 Anki 卡片|Agent 系统设计也绕不开
+ByteByteGoHq/system-design-101|interview|core|en|用图解讲复杂系统，系统设计面试速成|面试画图表达范本
+bbruceyuan/AI-Interview-Code|interview|advanced|zh|LLM 面试手撕题合集，含 Self-Attention、AUC 等|算法岗手写环节
+caomaolufei/AIInfraGuide|interview|core|zh|AI Infra 全栈学习资料，覆盖推理、训练、显存与并行|Infra 岗必备
+Imironman123/llm-interview-notes|interview|optional|zh|345 道大模型算法、应用、Infra 面试题与 12 家大厂面经|面经横向对比
+mlabonne/llm-course|foundations|core|en|LLM 工程师路线图与 Colab，覆盖数学、Transformer、微调、RAG 与部署|从 0 到 LLM 工程师的最短路径
+rasbt/LLMs-from-scratch|foundations|core|en|从零用 PyTorch 实现 ChatGPT 级 LLM，逐步解释注意力、训练与微调|面试手写 Transformer 时的最佳复现材料
+karpathy/nanoGPT|foundations|core|en|极简 GPT 训练与微调实现，代码短小可读|理解 GPT 训练循环
+karpathy/LLM101n|foundations|advanced|en|从零构建 Storyteller 的 LLM 课程|系统理解 LLM 工程
+huggingface/transformers|foundations|core|en|事实标准的模型定义与训练框架|读源码理解 Attention 与生成
+dair-ai/Prompt-Engineering-Guide|foundations|core|en|Prompt、Context Engineering、RAG 与 Agent 指南及论文|提示工程系统化
+f/prompts.chat|foundations|optional|en|最大的提示词社区，18 万星|找 prompt 灵感
+openai/openai-cookbook|foundations|core|en|OpenAI API 官方示例，含函数调用、RAG、评估与结构化输出|工程最佳实践
+anthropics/claude-cookbooks|foundations|core|en|Claude 官方 cookbook，含工具调用、Agent、RAG 与视觉|与 OpenAI cookbook 互补
+google-gemini/cookbook|foundations|advanced|en|Gemini API 示例与指南|多模态与长上下文案例
+microsoft/generative-ai-for-beginners|foundations|core|en|21 节生成式 AI 入门课|零基础系统入门
+microsoft/ai-agents-for-beginners|foundations|core|en|18 节 AI Agent 入门课，含工具、RAG 与多 Agent|Agent 入门最佳免费课
+datawhalechina/happy-llm|foundations|core|zh|从零构建大模型的中文教程|中文 LLM 原理与实战
+datawhalechina/so-large-lm|foundations|advanced|zh|大模型基础，一文了解大模型核心知识|中文理论补课
+datawhalechina/self-llm|foundations|advanced|zh|开源大模型食用指南，Linux 环境微调与部署|国内模型实操
+datawhalechina/llm-cookbook|foundations|core|zh|吴恩达大模型系列课程中文版|Prompt、RAG、Agent 入门
+d2l-ai/d2l-zh|foundations|advanced|zh|动手学深度学习中文版|深度学习基础
+chiphuyen/aie-book|foundations|core|en|AI Engineering 配套资源|系统设计与生产化
+microsoft/autogen|agent|core|en|微软多 Agent 编程框架，事件驱动、可扩展|多 Agent 面试必知
+langchain-ai/langgraph|agent|core|en|有状态图编排框架，支持持久化与人工介入|生产级 Agent 工作流首选
+langchain-ai/langchain|agent|core|en|最流行的 LLM 应用框架，工具、记忆与 RAG 生态完整|面试常问 LangChain 解决了什么
+crewAIInc/crewAI|agent|core|en|角色扮演式多 Agent 编排框架|多 Agent 协作案例多
+FoundationAgents/MetaGPT|agent|core|en|多 Agent 软件公司，SOP 驱动|研究多 Agent 分工
+OpenBMB/ChatDev|agent|advanced|en|LLM 多 Agent 协作开发软件|多 Agent 对话与角色设计
+humanlayer/12-factor-agents|agent|core|en|生产级 LLM 软件十二条原则|回答如何把 Agent 做成产品的框架
+openai/openai-agents-python|agent|core|en|OpenAI 官方轻量多 Agent 框架，含 handoff、guardrails 与 tracing|理解 Agents SDK 设计
+google/adk-python|agent|advanced|en|Google 代码优先 Agent 开发套件，含评估与部署|大厂 Agent 平台设计
+huggingface/smolagents|agent|advanced|en|极简 Agent 库，代码即动作|理解 Code-as-Action
+pydantic/pydantic-ai|agent|advanced|en|类型安全的 Python Agent 框架|结构化输出与工具 schema
+openai/swarm|agent|optional|en|OpenAI 教育性多 Agent 编排框架|轻量 handoff 原型
+agno-agi/agno|agent|optional|en|自管理 Agent 平台|了解 Agent 产品化
+langflow-ai/langflow|agent|optional|en|可视化 Agent 与工作流搭建|低代码平台
+FlowiseAI/Flowise|agent|optional|en|可视化 AI Agent 搭建|低代码平台
+langgenius/dify|agent|core|zh|开源 LLM 应用开发平台，Agent 工作流加 RAG|国内落地最常见
+microsoft/semantic-kernel|agent|advanced|en|微软 LLM 应用 SDK，插件、规划与记忆|.NET 生态
+stanfordnlp/dspy|agent|core|en|用编程而非提示词优化 LM 流水线|面试问自动优化 prompt 必知
+infiniflow/ragflow|rag|core|zh|企业级 RAG 引擎，深度文档理解|国内 RAG 落地标杆
+labring/FastGPT|rag|advanced|zh|知识库问答平台，可视化编排|产品化 RAG
+milvus-io/milvus|rag|core|en|云原生向量数据库|向量检索必知
+qdrant/qdrant|rag|core|en|高性能向量数据库，Rust 实现|选型对比
+weaviate/weaviate|rag|advanced|en|对象与向量混合数据库|混合检索
+chroma-core/chroma|rag|advanced|en|轻量嵌入式向量库|原型首选
+pgvector/pgvector|rag|core|en|Postgres 向量扩展|工程选型常考
+facebookresearch/faiss|rag|core|en|高效相似度检索库|ANN 原理
+huggingface/sentence-transformers|rag|core|en|Embedding 与 Rerank 模型库|向量模型实践
+microsoft/graphrag|rag|core|en|基于知识图谱的 RAG|GraphRAG 必知
+HKUDS/LightRAG|rag|advanced|en|轻量图增强 RAG，EMNLP 2025|图 RAG 新范式
+OpenSPG/KAG|rag|advanced|zh|逻辑形式引导的推理检索框架|知识图谱加 RAG
+run-llama/llama_index|rag|core|en|文档处理与 RAG 数据框架|RAG 工程化
+deepset-ai/haystack|rag|advanced|en|生产级 RAG 与 Agent 管道框架|管道编排
+mem0ai/mem0|memory|core|en|Agent 长期记忆层，负责记忆抽取、存储与检索|记忆面试必知
+letta-ai/letta|memory|core|en|有状态 Agent 平台，MemGPT 的工程演进|上下文分页与记忆管理
+getzep/graphiti|memory|advanced|en|面向 Agent 的实时知识图谱记忆|图记忆
+getzep/zep|memory|advanced|en|Agent 记忆与上下文工程平台|记忆产品化
+langchain-ai/langmem|memory|advanced|en|LangGraph 官方记忆库|记忆抽象
+coleam00/context-engineering-intro|memory|core|en|上下文工程入门，解释为什么 context 比 prompt 更重要|2026 面试高频
+modelcontextprotocol/servers|tools|core|en|MCP 官方参考服务器集合|MCP 必知
+punkpeye/awesome-mcp-servers|tools|core|en|最大的 MCP 服务器列表|MCP 生态全景
+microsoft/mcp-for-beginners|tools|core|en|MCP 入门课程|系统学 MCP
+modelcontextprotocol/python-sdk|tools|core|en|MCP 官方 Python SDK|手写 MCP server
+PrefectHQ/fastmcp|tools|advanced|en|快速构建 MCP server 与 client 的 Python 框架|工程实践
+browser-use/browser-use|tools|core|en|让 Agent 操作浏览器|Computer Use 面试必知
+browserbase/stagehand|tools|advanced|en|面向 Agent 的浏览器自动化 SDK|Web Agent
+Skyvern-AI/skyvern|tools|advanced|en|用 LLM 与视觉自动化浏览器工作流|视觉 Web Agent
+microsoft/playwright-mcp|tools|core|en|Playwright MCP server|浏览器工具接入
+ChromeDevTools/chrome-devtools-mcp|tools|advanced|en|Chrome DevTools MCP，给 coding agent 用|调试型 Agent
+web-infra-dev/midscene|tools|optional|zh|自然语言驱动 UI 自动化|国内 Web Agent
+e2b-dev/E2B|tools|core|en|安全云沙箱，给 Agent 真实工具环境|代码执行沙箱必知
+OpenHands/OpenHands|code|core|en|开源 AI 软件开发 Agent 平台|Coding Agent 架构必知
+SWE-agent/SWE-agent|code|core|en|用 Agent 自动修 GitHub issue|SWE-bench 基线
+SWE-bench/SWE-bench|code|core|en|真实 GitHub issue 修复基准|Coding Agent 评测必知
+Aider-AI/aider|code|core|en|终端 AI 结对编程|仓库级编辑
+cline/cline|code|core|en|IDE 里的自主 coding agent|工具调用与审批流
+RooCodeInc/Roo-Code|code|advanced|en|多角色 coding agent|模式与角色设计
+continuedev/continue|code|advanced|en|开源 coding agent 与 IDE 插件|上下文构建
+aaif-goose/goose|code|advanced|en|可扩展本地 AI agent，能执行、编辑与测试|本地 Agent
+openai/codex|code|core|en|OpenAI 终端 coding agent|2026 必知
+google-gemini/gemini-cli|code|core|en|Gemini 终端 Agent，开源|大厂 CLI Agent
+hiyouga/LlamaFactory|training|core|zh|统一微调 100+ LLM 与 VLM，ACL 2024|微调面试必知
+unslothai/unsloth|training|core|en|更快更省显存的微调与本地运行|LoRA 与 QLoRA 实践
+huggingface/peft|training|core|en|参数高效微调标准库|LoRA 原理
+artidoro/qlora|training|advanced|en|QLoRA 论文官方实现|4-bit 微调
+huggingface/trl|training|core|en|RLHF、DPO、GRPO 训练库|后训练必知
+verl-project/verl|training|core|zh|字节 HybridFlow，RL 后训练框架|Agentic RL 热门
+OpenRLHF/OpenRLHF|training|advanced|en|基于 Ray 的高性能 RLHF 框架|PPO 与 DPO 工程
+modelscope/ms-swift|training|advanced|zh|魔搭微调框架，支持 600+ 模型|国内实践
+axolotl-ai-cloud/axolotl|training|advanced|en|配置驱动的微调工具|多模型实验
+deepspeedai/DeepSpeed|training|core|en|分布式训练优化库，ZeRO 系列|大模型训练必知
+meta-pytorch/torchtune|training|advanced|en|PyTorch 原生后训练库|轻量微调
+allenai/open-instruct|training|advanced|en|AllenAI 后训练代码库|SFT 与 DPO 实战
+OpenPipe/ART|training|advanced|en|Agent RL 训练器，基于 GRPO|Agentic RL 实战
+PrimeIntellect-ai/prime-rl|training|advanced|en|大规模 Agentic RL 训练|分布式 RL
+vllm-project/vllm|inference|core|en|高吞吐 LLM 推理引擎，PagedAttention|推理面试必知
+sgl-project/sglang|inference|core|en|高性能 serving 框架，RadixAttention|与 vLLM 对比
+huggingface/text-generation-inference|inference|advanced|en|Hugging Face 生产级推理服务|部署
+NVIDIA/TensorRT-LLM|inference|advanced|en|NVIDIA 官方推理优化|GPU 部署
+ggml-org/llama.cpp|inference|core|en|C 与 C++ 本地推理，GGUF 格式|端侧与量化
+ollama/ollama|inference|core|en|一键本地跑 LLM|本地部署
+lm-sys/FastChat|inference|advanced|en|Vicuna 训练、服务与评估平台|早期 serving
+kvcache-ai/ktransformers|inference|advanced|zh|异构推理与微调优化，CPU 加 GPU|显存优化
+flashinfer-ai/flashinfer|inference|advanced|en|LLM serving kernel 库|推理 kernel
+Dao-AILab/flash-attention|inference|core|en|FlashAttention 官方实现|Attention 优化必知
+NVIDIA/cutlass|inference|advanced|en|CUDA 高性能线性代数模板|Kernel 层
+triton-lang/triton|inference|advanced|en|GPU kernel DSL|写 kernel
+ray-project/ray|inference|core|en|分布式计算引擎|大规模 serving 与 RL
+kserve/kserve|inference|advanced|en|Kubernetes 模型服务|云原生部署
+BerriAI/litellm|inference|core|en|100+ LLM API 统一网关|多模型接入与成本
+openai/evals|eval|core|en|OpenAI 评估框架与 benchmark registry|评测入门
+EleutherAI/lm-evaluation-harness|eval|core|en|标准 LLM few-shot 评测框架|跑分必知
+confident-ai/deepeval|eval|core|en|LLM 评估框架，像单元测试一样评测|Agent eval
+vibrantlabsai/ragas|eval|core|en|RAG 评估指标库|RAG 评测必知
+langfuse/langfuse|eval|core|en|开源 LLM 可观测与评测平台|trace 与 eval
+Arize-ai/phoenix|eval|advanced|en|AI 可观测与评估|生产监控
+traceloop/openllmetry|eval|advanced|en|基于 OpenTelemetry 的 LLM 可观测|标准化 tracing
+comet-ml/opik|eval|advanced|en|调试、评估与监控 LLM 应用|一站式
+AgentOps-AI/agentops|eval|advanced|en|Agent 监控、成本与 benchmark|Agent 可观测
+stanford-crfm/helm|eval|advanced|en|HELM 全面语言模型评测|学术评测
+mlflow/mlflow|eval|advanced|en|ML 与 LLM 实验及模型管理|MLOps
+promptfoo/promptfoo|eval|core|en|Prompt、Agent 与 RAG 测试及红队|CI 里跑 eval
+guardrails-ai/guardrails|safety|core|en|给 LLM 加输入输出校验|护栏
+NVIDIA-NeMo/Guardrails|safety|advanced|en|可编程安全控制|企业护栏
+meta-llama/PurpleLlama|safety|advanced|en|Llama 安全工具集|红队与安全
+OWASP/www-project-top-10-for-large-language-model-applications|safety|core|en|OWASP LLM Top 10|安全面试必知
+protectai/llm-guard|safety|advanced|en|LLM 交互安全工具包|输入输出防护
+protectai/rebuff|safety|optional|en|Prompt injection 检测|注入检测
+deadbits/vigil-llm|safety|optional|en|Prompt injection 与 jailbreak 检测|检测思路
+data-privacy-stack/presidio|safety|advanced|en|PII 检测与脱敏|数据合规
+Hannibal046/Awesome-LLM|awesome|core|en|LLM 论文、模型与工具总览|建立全景图
+eugeneyan/applied-ml|awesome|core|en|工业界 ML 与 LLM 论文博客合集|生产落地视角
+e2b-dev/awesome-ai-agents|awesome|advanced|en|AI Agent 项目列表|找项目
+kaushikb11/awesome-llm-agents|awesome|advanced|en|LLM Agent 框架列表|框架选型
+steven2358/awesome-generative-ai|awesome|advanced|en|生成式 AI 项目与服务列表|行业全景
+Shubhamsaboo/awesome-llm-apps|awesome|core|en|100+ 可运行的 LLM、Agent 与 RAG 应用|找项目灵感

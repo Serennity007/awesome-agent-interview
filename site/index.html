@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Awesome Agent Interview — 172 questions, 162 repos</title>
+  <meta name="description" content="A curated Agent / LLM interview handbook: 172 questions, 162 repositories, 64 papers, 12 system designs." />
+  <meta property="og:title" content="Awesome Agent Interview" />
+  <meta property="og:description" content="Agent 八股文 · LLM 面试知识库. 172 questions, 162 curated repositories, 64 papers." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1020'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='52' font-weight='700' text-anchor='middle' fill='%2300d4ff'%3EAI%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+  </div>
+
+  <header class="nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark">AI</span>
+      <span class="brand-text">awesome-agent-interview</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#repos">Repositories</a>
+      <a href="#questions">Question bank</a>
+      <a href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/papers.md">Papers</a>
+      <a class="nav-cta" href="https://github.com/Serennity007/awesome-agent-interview">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> AGENT INTERVIEW · 2026 EDITION</div>
+      <h1>Everything you need to pass<br /><span class="grad">the Agent interview.</span></h1>
+      <p class="lede">
+        172 questions with answers and follow-ups, 162 hand-picked repositories,
+        64 papers and 12 system designs. Built for LLM / Agent / AI Infra roles.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/question-bank.md#30-%E9%81%93%E5%BF%85%E8%83%8C%E6%8C%89%E4%BC%98%E5%85%88%E7%BA%A7">Start with 30 must-know questions</a>
+        <a class="btn btn-ghost" href="https://github.com/Serennity007/awesome-agent-interview">Star on GitHub</a>
+      </div>
+      <div class="stats" id="stats" aria-label="Repository statistics">
+        <div class="stat"><span class="stat-value" data-stat="questions">—</span><span class="stat-label">questions</span></div>
+        <div class="stat"><span class="stat-value" data-stat="repos">—</span><span class="stat-label">repositories</span></div>
+        <div class="stat"><span class="stat-value" data-stat="stars">—</span><span class="stat-label">combined stars</span></div>
+        <div class="stat"><span class="stat-value" data-stat="papers">—</span><span class="stat-label">papers</span></div>
+      </div>
+    </section>
+
+    <section class="repos" id="repos">
+      <div class="section-head">
+        <div>
+          <div class="kicker">CURATED, NOT CRAWLED</div>
+          <h2>Repository directory</h2>
+        </div>
+        <p class="muted" id="result-count">Loading…</p>
+      </div>
+
+      <div class="search-wrap">
+        <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+          <path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <input id="search" type="search" placeholder="Search 162 repositories — try “MCP”, “RAG”, “vLLM”, “memory”…" autocomplete="off" aria-label="Search repositories" />
+        <kbd class="search-kbd">/</kbd>
+      </div>
+
+      <div class="filter-row">
+        <div class="chips" id="filters" role="group" aria-label="Filter by category"></div>
+        <label class="sort">
+          <span>Sort</span>
+          <select id="sort">
+            <option value="curated" selected>Curated order</option>
+            <option value="stars">Most stars</option>
+            <option value="alpha">A → Z</option>
+            <option value="level">Must-read first</option>
+          </select>
+        </label>
+      </div>
+      <div class="chips chips-sm" id="levels" role="group" aria-label="Filter by level"></div>
+
+      <div class="grid" id="grid" aria-live="polite"></div>
+      <div class="empty" id="empty" hidden>
+        <p>No repository matches that search.</p>
+        <button class="btn btn-ghost" id="reset">Reset filters</button>
+      </div>
+    </section>
+
+    <section class="questions" id="questions">
+      <div class="section-head">
+        <div>
+          <div class="kicker">THE CORE</div>
+          <h2>172 questions, 13 chapters</h2>
+        </div>
+        <p class="muted">Chinese answers · English terminology · follow-up questions</p>
+      </div>
+      <div class="q-grid">
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/01-llm-foundations.md"><span class="q-no">01</span><strong>LLM foundations</strong><span>Transformer, attention, RoPE, KV cache, training memory</span><em>16 questions</em></a>
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/02-agent-foundations.md"><span class="q-no">02</span><strong>Agent foundations</strong><span>Loop, ReAct, tools, HITL, failure modes, production design</span><em>17 questions</em></a>
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/03-planning-and-reasoning.md"><span class="q-no">03</span><strong>Planning &amp; reasoning</strong><span>CoT, self-consistency, ToT, LATS, replanning, PRM</span><em>13 questions</em></a>
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/04-memory-and-context.md"><span class="q-no">04</span><strong>Memory &amp; context</strong><span>Working/episodic memory, MemGPT, context engineering</span><em>13 questions</em></a>
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/05-tool-use-and-mcp.md"><span class="q-no">05</span><strong>Tools &amp; MCP</strong><span>JSON schema, MCP, browser, computer use, sandboxes</span><em>15 questions</em></a>
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/06-rag-and-retrieval.md"><span class="q-no">06</span><strong>RAG &amp; retrieval</strong><span>Chunking, hybrid search, rerank, GraphRAG, faithfulness</span><em>17 questions</em></a>
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/07-multi-agent-systems.md"><span class="q-no">07</span><strong>Multi-agent systems</strong><span>Topologies, handoff, conflicts, evaluation, security</span><em>11 questions</em></a>
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/08-training-and-rl.md"><span class="q-no">08</span><strong>Training &amp; RL</strong><span>LoRA, QLoRA, PPO, DPO, GRPO, Agentic RL</span><em>15 questions</em></a>
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/09-inference-and-serving.md"><span class="q-no">09</span><strong>Inference &amp; serving</strong><span>Prefill/decode, PagedAttention, quantization, capacity</span><em>15 questions</em></a>
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/10-evaluation-and-observability.md"><span class="q-no">10</span><strong>Evaluation &amp; observability</strong><span>LLM judge, pass@k, tracing, CI gates, incidents</span><em>14 questions</em></a>
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/11-safety-and-security.md"><span class="q-no">11</span><strong>Safety &amp; security</strong><span>Prompt injection, OWASP LLM Top 10, sandboxing, red team</span><em>14 questions</em></a>
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/12-system-design.md"><span class="q-no">12</span><strong>System design</strong><span>Enterprise RAG, coding agent, deep research, voice, platform</span><em>12 scenarios</em></a>
+        <a class="q-card" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/questions/13-coding-challenges.md"><span class="q-no">13</span><strong>Coding challenges</strong><span>Attention, KV cache, sampling, BPE, LoRA, BM25, RRF</span><em>12 tasks</em></a>
+      </div>
+      <div class="q-actions">
+        <a class="btn btn-primary" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/question-bank.md">Open the full question bank</a>
+        <a class="btn btn-ghost" href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/cheat-sheet.md">One-page cheat sheet</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Awesome Agent Interview</strong>
+      <span>MIT © 2026 Liang Zhengtao</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Serennity007/awesome-agent-interview">GitHub</a>
+      <a href="https://github.com/Serennity007/awesome-agent-interview/blob/main/docs/repo-index.md">Repo index</a>
+      <a href="https://github.com/Serennity007/awesome-agent-interview/blob/main/CONTRIBUTING.md">Contribute</a>
+      <a href="https://github.com/Serennity007/resume">Resume</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
