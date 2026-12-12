@@ -9,12 +9,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-22c55e?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-8b5cf6?style=flat-square)](LICENSE)
-[![Questions](https://img.shields.io/badge/题目-172-00d4ff?style=flat-square)](docs/question-bank.md)
+[![Questions](https://img.shields.io/badge/题目-242-00d4ff?style=flat-square)](docs/question-bank.md)
 [![Repos](https://img.shields.io/badge/精选仓库-162-00d4ff?style=flat-square)](docs/repo-index.md)
 [![Stars](https://img.shields.io/github/stars/Serennity007/awesome-agent-interview?style=flat-square&color=00d4ff)](https://github.com/Serennity007/awesome-agent-interview/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/Serennity007/awesome-agent-interview?style=flat-square&color=8b5cf6)](https://github.com/Serennity007/awesome-agent-interview/commits/main)
 
-**172 道面试题 · 162 个精选仓库 · 637 万 Star · 64 篇论文 · 12 道系统设计。**
+**242 道面试题 · 162 个精选仓库 · 637 万 Star · 64 篇论文 · 14 道系统设计。**
 
 一份可以直接拿来复习的 Agent / LLM 面试八股：题目、答案、追问、论文、项目和仓库地图都在这里。
 
@@ -25,8 +25,8 @@
 ## 为什么是这个仓库
 
 - **不是链接堆。** 每个仓库都有一句中文说明：它是什么、面试为什么要看。
-- **有答案，也有追问。** 172 道题按“一句话答案 → 机制/取舍 → 追问”组织，而不是只列问题。
-- **系统设计齐全。** 企业 RAG、Coding Agent、Deep Research、客服、浏览器、语音、记忆、网关、评测平台等 12 个场景。
+- **有答案，也有追问。** 242 道题按“一句话答案 → 机制/取舍 → 追问”组织，而不是只列问题。
+- **系统设计齐全。** 企业 RAG、Coding Agent、Deep Research、客服、浏览器、语音、记忆、网关、评测平台等 14 个场景。
 - **能手撕。** Attention、KV Cache、采样、BPE、LoRA、ReAct、BM25、RRF、DAG 调度都有可运行代码。
 - **持续更新。** GitHub Actions 每周刷新 Star、定期检查链接；所有数据在 [`data/repos.json`](data/repos.json)。
 
@@ -47,7 +47,7 @@
 | 你只有… | 做什么 | 能到什么程度 |
 |---|---|---|
 | **1 小时** | 看 [Cheat Sheet](docs/cheat-sheet.md) + [Agent 基础](docs/questions/02-agent-foundations.md) 前 10 题 | 扛过电话初筛 |
-| **1 天** | [30 道必背](docs/question-bank.md#30-道必背按优先级) + 3 道系统设计 | 覆盖一面 80% |
+| **1 天** | [36 道必背](docs/question-bank.md#must-know) + 3 道系统设计 | 覆盖一面 80% |
 | **7 天** | [7 天冲刺](docs/roadmap.md#7-天冲刺) | 完整面试准备 |
 | **30 天** | [30 天计划](docs/roadmap.md#30-天系统准备) + 一个 [作品集项目](docs/projects.md) | 应用/算法岗可投 |
 | **90 天** | [90 天作品集](docs/roadmap.md#90-天作品集) + 论文复现 | 冲高阶/研究岗 |
@@ -78,7 +78,7 @@ while not done:
 
 ## 题库
 
-13 章、172 道题，中文答案 + 英文术语。点击章节开始。
+16 章、242 道题，中文答案 + 英文术语。点击章节开始。
 
 | # | 章节 | 题数 | 内容 |
 |---|---|---:|---|
@@ -93,10 +93,13 @@ while not done:
 | 09 | [推理与部署](docs/questions/09-inference-and-serving.md) | 15 | Prefill/Decode、PagedAttention、量化、容量规划 |
 | 10 | [评测与可观测](docs/questions/10-evaluation-and-observability.md) | 14 | LLM Judge、pass@k、Tracing、CI 门禁、事故排查 |
 | 11 | [安全与对齐](docs/questions/11-safety-and-security.md) | 14 | Prompt Injection、OWASP LLM Top 10、沙箱、红队 |
-| 12 | [系统设计](docs/questions/12-system-design.md) | 12 | 企业 RAG、Coding Agent、Deep Research、语音、平台 |
+| 12 | [系统设计](docs/questions/12-system-design.md) | 14 | 企业 RAG、Coding Agent、Deep Research、语音、平台、AI SRE、CRM |
 | 13 | [手撕代码](docs/questions/13-coding-challenges.md) | 12 | Attention、KV Cache、采样、BPE、LoRA、ReAct、BM25、RRF |
+| 14 | [多模态、语音与实时 Agent](docs/questions/14-multimodal-and-voice-agents.md) | 20 | 图像/视频 token、GUI grounding、语音延迟、VLA、多模态安全 |
+| 15 | [产品化、数据与业务](docs/questions/15-agent-product-and-data.md) | 20 | 场景选择、ROI、数据飞轮、A/B、计费、落地 |
+| 16 | [进阶 30 题](docs/questions/16-advanced-rapid-fire.md) | 30 | 失败模式、停止条件、缓存、路由、回滚、复盘 |
 
-**另外：** [30 道必背](docs/question-bank.md#30-道必背按优先级) · [学习路线](docs/roadmap.md) · [面试流程与答题框架](docs/interview-loop.md) · [64 篇论文](docs/papers.md) · [12 个项目](docs/projects.md)
+**另外：** [36 道必背](docs/question-bank.md#must-know) · [学习路线](docs/roadmap.md) · [面试流程与答题框架](docs/interview-loop.md) · [64 篇论文](docs/papers.md) · [12 个项目](docs/projects.md)
 
 ---
 
@@ -122,7 +125,7 @@ while not done:
 
 ### 一个反常识建议
 
-不要按章节顺序背。先做一套 [30 道必背](docs/question-bank.md#30-道必背按优先级)，找出漏洞，再回到章节补。**面试考的是连接能力，不是目录记忆。**
+不要按章节顺序背。先做一套 [36 道必背](docs/question-bank.md#must-know)，找出漏洞，再回到章节补。**面试考的是连接能力，不是目录记忆。**
 
 ---
 
@@ -201,7 +204,7 @@ while not done:
 
 ---
 
-## 系统设计 12 题
+## 系统设计 14 题
 
 每个场景都按“需求 → 规模 → 架构 → 数据 → 取舍 → 失败模式 → 指标”展开。
 
@@ -217,6 +220,8 @@ while not done:
 10. [评测与可观测平台](docs/questions/12-system-design.md)
 11. [多 Agent 软件团队](docs/questions/12-system-design.md)
 12. [多模态文档 RAG](docs/questions/12-system-design.md)
+13. [AI SRE / 运维 Agent](docs/questions/12-system-design.md)
+14. [销售 / CRM Agent](docs/questions/12-system-design.md)
 
 ---
 
@@ -243,3 +248,7 @@ while not done:
 ## 致谢
 
 本仓库是索引/整理，版权归原作者所有。Star 数来自 GitHub API，每周刷新。感谢所有被收录仓库的维护者。
+
+
+
+

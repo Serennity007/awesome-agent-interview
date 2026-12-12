@@ -1,6 +1,6 @@
-# Question Bank · 172 道 Agent / LLM 面试题
+# Question Bank · 242 道 Agent / LLM 面试题
 
-> 13 个章节 · 172 道题（含 12 道手撕代码）· 12 道系统设计（另计）
+> 16 个章节 · 242 道题（含 12 道手撕代码）· 14 道系统设计（另计）
 >
 > 每道题都按“一句话答案 → 机制/取舍 → 追问”组织。先自己答，再看答案；能说出追问，才算掌握。
 
@@ -19,10 +19,14 @@
 | 09 | [推理、部署与 AI Infra](questions/09-inference-and-serving.md) | 15 | ★★★★☆ | Infra / 算法 |
 | 10 | [评测与可观测性](questions/10-evaluation-and-observability.md) | 14 | ★★★★★ | 所有岗位 |
 | 11 | [安全、对齐与 Agent 风险](questions/11-safety-and-security.md) | 14 | ★★★★☆ | 所有岗位 |
-| 12 | [Agent 系统设计](questions/12-system-design.md) | 12 场景 | ★★★★★ | 应用 / 架构 |
+| 12 | [Agent 系统设计](questions/12-system-design.md) | 14 场景 | ★★★★★ | 应用 / 架构 |
 | 13 | [手撕代码与工程实现](questions/13-coding-challenges.md) | 12 题 | ★★★★☆ | 算法 / 应用 |
+| 14 | [多模态、语音与实时 Agent](questions/14-multimodal-and-voice-agents.md) | 20 | ★★★★☆ | 应用 / 算法 / 端侧 |
+| 15 | [Agent 产品化、数据与业务](questions/15-agent-product-and-data.md) | 20 | ★★★★★ | 应用 / FDE / 产品 |
+| 16 | [进阶 30 题：面试追问速答](questions/16-advanced-rapid-fire.md) | 30 | ★★★★★ | 所有 Agent 岗 |
 
-## 30 道必背（按优先级）
+<a id="must-know"></a>
+## 必背清单（36 题，按优先级）
 
 | # | 问题 | 章节 |
 |---|---|---|
@@ -56,6 +60,12 @@
 | 28 | DPO 与 GRPO | [08](questions/08-training-and-rl.md) |
 | 29 | LLM-as-a-Judge 的偏差 | [10](questions/10-evaluation-and-observability.md) |
 | 30 | Prompt Injection 与 OWASP LLM Top 10 | [11](questions/11-safety-and-security.md) |
+| 31 | 多模态 Agent 架构与 GUI grounding | [14](questions/14-multimodal-and-voice-agents.md) |
+| 32 | 语音 Agent 的级联/端到端与延迟预算 | [14](questions/14-multimodal-and-voice-agents.md) |
+| 33 | 如何选第一个 Agent 场景并算 ROI | [15](questions/15-agent-product-and-data.md) |
+| 34 | 数据飞轮与线上 badcase 分析 | [15](questions/15-agent-product-and-data.md) |
+| 35 | Agent 为什么会“越努力越错” | [16](questions/16-advanced-rapid-fire.md) |
+| 36 | 如何设计停止条件与预算 | [16](questions/16-advanced-rapid-fire.md) |
 
 ## 怎么用这套题
 

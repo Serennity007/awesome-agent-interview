@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this collection in teaching, research or hiring, please cite it."
 title: "Awesome Agent Interview: Agent 八股文 and LLM Interview Knowledge Base"
 abstract: >-
-  A curated interview handbook for LLM, Agent and AI Infra roles: 172 questions
-  with answers and follow-ups, 162 annotated repositories, 64 papers and 12
+  A curated interview handbook for LLM, Agent and AI Infra roles: 242 questions
+  with answers and follow-ups, 162 annotated repositories, 64 papers and 14
   system-design scenarios.
 authors:
   - family-names: "Liang"
@@ -11,7 +11,7 @@ authors:
     alias: "Serennity007"
     affiliation: "Beijing Institute of Technology"
 year: 2026
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2026-12-12
 url: "https://github.com/Serennity007/awesome-agent-interview"
 repository-code: "https://github.com/Serennity007/awesome-agent-interview"
@@ -24,3 +24,4 @@ keywords:
   - MCP
   - evaluation
   - AI infrastructure
+

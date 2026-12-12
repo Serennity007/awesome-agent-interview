@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented here.
 
+## 1.1.0 — 2026-12-12
+
+### Added
+
+- 70 new questions in three new chapters:
+  - **14 · Multimodal, voice and realtime agents** (20) — image/video tokens, GUI grounding, speech latency, VLA, multimodal safety.
+  - **15 · Productization, data and business** (20) — scenario selection, ROI, data flywheel, A/B, pricing, go-to-market.
+  - **16 · Advanced rapid-fire** (30) — failure modes, stop conditions, caching, routing, rollback, incident review.
+- Two new system-design scenarios: **AI SRE / ops agent** and **sales / CRM agent** (14 total).
+- "36 must-know" shortlist with a stable `#must-know` anchor.
+
+### Changed
+
+- Total question count: 172 → **242**; chapters: 13 → **16**; system designs: 12 → **14**.
+- Updated README (EN/ZH/JA), searchable site, citation metadata and tests.
+
 ## 1.0.0 — 2026-12-12
 
 ### Added

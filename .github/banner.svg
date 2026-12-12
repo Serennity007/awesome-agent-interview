@@ -51,22 +51,22 @@
       <g>
         <rect x="0" y="0" width="138" height="34" rx="8" fill="#ffffff" fill-opacity="0.04"/>
         <rect x="0.5" y="0.5" width="137" height="33" rx="7.5" stroke="#8fe8ff" stroke-opacity="0.22"/>
-        <text x="16" y="22" fill="#8fe8ff">170+ QUESTIONS</text>
+        <text x="16" y="22" fill="#8fe8ff">240+ QUESTIONS</text>
       </g>
       <g transform="translate(150 0)">
         <rect x="0" y="0" width="138" height="34" rx="8" fill="#ffffff" fill-opacity="0.04"/>
         <rect x="0.5" y="0.5" width="137" height="33" rx="7.5" stroke="#b79cff" stroke-opacity="0.22"/>
-        <text x="16" y="22" fill="#c9b8ff">150+ REPOS</text>
+        <text x="16" y="22" fill="#c9b8ff">160+ REPOS</text>
       </g>
       <g transform="translate(300 0)">
         <rect x="0" y="0" width="126" height="34" rx="8" fill="#ffffff" fill-opacity="0.04"/>
         <rect x="0.5" y="0.5" width="125" height="33" rx="7.5" stroke="#7effc4" stroke-opacity="0.2"/>
-        <text x="16" y="22" fill="#8fffd0">40 PAPERS</text>
+        <text x="16" y="22" fill="#8fffd0">64 PAPERS</text>
       </g>
       <g transform="translate(438 0)">
         <rect x="0" y="0" width="168" height="34" rx="8" fill="#ffffff" fill-opacity="0.04"/>
         <rect x="0.5" y="0.5" width="167" height="33" rx="7.5" stroke="#ffd479" stroke-opacity="0.2"/>
-        <text x="16" y="22" fill="#ffe0a3">12 SYSTEM DESIGNS</text>
+        <text x="16" y="22" fill="#ffe0a3">14 SYSTEM DESIGNS</text>
       </g>
     </g>
 
@@ -80,3 +80,4 @@
     </g>
   </g>
 </svg>
+

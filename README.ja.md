@@ -9,11 +9,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-22c55e?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-8b5cf6?style=flat-square)](LICENSE)
-[![Questions](https://img.shields.io/badge/questions-172-00d4ff?style=flat-square)](docs/question-bank.md)
+[![Questions](https://img.shields.io/badge/questions-242-00d4ff?style=flat-square)](docs/question-bank.md)
 [![Repos](https://img.shields.io/badge/repos-162-00d4ff?style=flat-square)](docs/repo-index.md)
 [![Stars](https://img.shields.io/github/stars/Serennity007/awesome-agent-interview?style=flat-square&color=00d4ff)](https://github.com/Serennity007/awesome-agent-interview/stargazers)
 
-**172 問 · 162 リポジトリ · 合計 637 万 Star · 64 論文 · 12 システム設計。**
+**242 問 · 162 リポジトリ · 合計 637 万 Star · 64 論文 · 14 システム設計。**
 
 LLM / Agent / AI Infra の面接対策として、GitHub 上の優れた公開資料を厳選し、中国語の解答・追加質問・学習ロードマップをまとめたリポジトリです。
 
@@ -24,8 +24,8 @@ LLM / Agent / AI Infra の面接対策として、GitHub 上の優れた公開�
 ## このリポジトリの特徴
 
 - **リンク集ではありません。** 各リポジトリに「何か」「なぜ面接で重要なのか」を中国語で説明。
-- **解答と追加質問つき。** 172 問を「一言の答え → 仕組み/トレードオフ → 追加質問」で構成。
-- **システム設計 12 問。** 企業 RAG、Coding Agent、Deep Research、カスタマーサポート、ブラウザ、音声、メモリ、ゲートウェイ、評価基盤など。
+- **解答と追加質問つき。** 242 問を「一言の答え → 仕組み/トレードオフ → 追加質問」で構成。
+- **システム設計 14 問。** 企業 RAG、Coding Agent、Deep Research、カスタマーサポート、ブラウザ、音声、メモリ、ゲートウェイ、評価基盤など。
 - **手を動かす。** Attention、KV Cache、サンプリング、BPE、LoRA、ReAct、BM25、RRF、DAG スケジューラの Python 実装。
 - **自動更新。** GitHub Actions が週次で Star 数を更新し、リンク切れをチェック。
 
@@ -46,7 +46,7 @@ LLM / Agent / AI Infra の面接対策として、GitHub 上の優れた公開�
 | 使える時間 | やること | 到達点 |
 |---|---|---|
 | **1 時間** | [Cheat Sheet](docs/cheat-sheet.md) + [Agent 基礎](docs/questions/02-agent-foundations.md) の 10 問 | 電話スクリーニング対策 |
-| **1 日** | [必ず覚える 30 問](docs/question-bank.md#30-道必背按优先级) + システム設計 3 問 | 一次面接の 8 割 |
+| **1 日** | [必ず覚える 36 問](docs/question-bank.md#must-know) + システム設計 3 問 | 一次面接の 8 割 |
 | **7 日** | [7 日間スプリント](docs/roadmap.md#7-天冲刺) | 面接全体の準備 |
 | **30 日** | [30 日間プラン](docs/roadmap.md#30-天系统准备) + [作品プロジェクト](docs/projects.md) | 応用/アルゴリズム職 |
 | **90 日** | [90 日間ポートフォリオ](docs/roadmap.md#90-天作品集) + 論文再現 | シニア/研究職 |
@@ -77,7 +77,7 @@ while not done:
 
 ## 質問バンク
 
-13 章・172 問。中国語の解答に英語の技術用語を併記しています。
+16 章・242 問。中国語の解答に英語の技術用語を併記しています。
 
 | # | 章 | 問数 | 内容 |
 |---|---|---:|---|
@@ -92,10 +92,13 @@ while not done:
 | 09 | [推論と配備](docs/questions/09-inference-and-serving.md) | 15 | Prefill/Decode、PagedAttention、量子化、容量計画 |
 | 10 | [評価と可観測性](docs/questions/10-evaluation-and-observability.md) | 14 | LLM Judge、pass@k、Tracing、CI ゲート、障害調査 |
 | 11 | [安全とアライメント](docs/questions/11-safety-and-security.md) | 14 | Prompt Injection、OWASP LLM Top 10、サンドボックス、レッドチーム |
-| 12 | [システム設計](docs/questions/12-system-design.md) | 12 | 企業 RAG、Coding Agent、Deep Research、音声、基盤 |
+| 12 | [システム設計](docs/questions/12-system-design.md) | 14 | 企業 RAG、Coding Agent、Deep Research、音声、基盤、AI SRE、CRM |
 | 13 | [コーディング課題](docs/questions/13-coding-challenges.md) | 12 | Attention、KV Cache、サンプリング、BPE、LoRA、ReAct、BM25、RRF |
+| 14 | [マルチモーダル・音声 Agent](docs/questions/14-multimodal-and-voice-agents.md) | 20 | 画像/動画 token、GUI grounding、音声レイテンシ、VLA、安全 |
+| 15 | [プロダクト・データ・事業](docs/questions/15-agent-product-and-data.md) | 20 | シナリオ選定、ROI、データフライホイール、A/B、課金 |
+| 16 | [上級 30 問](docs/questions/16-advanced-rapid-fire.md) | 30 | 失敗モード、停止条件、キャッシュ、ルーティング、復旧 |
 
-**関連：** [必ず覚える 30 問](docs/question-bank.md#30-道必背按优先级) · [学習ロードマップ](docs/roadmap.md) · [面接フロー](docs/interview-loop.md) · [64 論文](docs/papers.md) · [12 プロジェクト](docs/projects.md)
+**関連：** [必ず覚える 36 問](docs/question-bank.md#must-know) · [学習ロードマップ](docs/roadmap.md) · [面接フロー](docs/interview-loop.md) · [64 論文](docs/papers.md) · [12 プロジェクト](docs/projects.md)
 
 ---
 
@@ -166,11 +169,11 @@ while not done:
 
 ---
 
-## システム設計 12 問
+## システム設計 14 問
 
 企業 RAG、Coding Agent、Deep Research、カスタマーサポート、マルチテナント Agent 基盤、ブラウザ Agent、音声 Agent、メモリ、LLM Gateway、評価基盤、マルチ Agent 開発チーム、マルチモーダル文書 RAG。
 
-[**設計テンプレートと 12 問 →**](docs/questions/12-system-design.md)
+[**設計テンプレートと 14 問 →**](docs/questions/12-system-design.md)
 
 ---
 
@@ -188,3 +191,8 @@ while not done:
 ## 謝辞
 
 本リポジトリはキュレーションであり、著作権は各原作者に帰属します。Star 数は GitHub API から取得し、週次で更新しています。
+
+
+
+
+

@@ -9,12 +9,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-22c55e?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-8b5cf6?style=flat-square)](LICENSE)
-[![Questions](https://img.shields.io/badge/questions-172-00d4ff?style=flat-square)](docs/question-bank.md)
+[![Questions](https://img.shields.io/badge/questions-242-00d4ff?style=flat-square)](docs/question-bank.md)
 [![Repos](https://img.shields.io/badge/curated_repos-162-00d4ff?style=flat-square)](docs/repo-index.md)
 [![Stars](https://img.shields.io/github/stars/Serennity007/awesome-agent-interview?style=flat-square&color=00d4ff)](https://github.com/Serennity007/awesome-agent-interview/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/Serennity007/awesome-agent-interview?style=flat-square&color=8b5cf6)](https://github.com/Serennity007/awesome-agent-interview/commits/main)
 
-**172 interview questions · 162 curated repositories · 6.4M combined stars · 64 papers · 12 system designs.**
+**242 interview questions · 162 curated repositories · 6.4M combined stars · 64 papers · 14 system designs.**
 
 A study guide for LLM / Agent / AI Infra interviews, built from the best public resources on GitHub — with Chinese answers, follow-up questions, and a curated map of what to read next.
 
@@ -25,8 +25,8 @@ A study guide for LLM / Agent / AI Infra interviews, built from the best public 
 ## Why this repo
 
 - **Not another link dump.** Every repository has a Chinese note explaining what it is and why an interview candidate should read it.
-- **Answers, not just questions.** 172 questions with a direct answer, the mechanism/trade-offs, and a follow-up an interviewer would actually ask.
-- **System design included.** 12 full scenarios: enterprise RAG, coding agent, deep research, customer service, browser agent, voice agent, memory, gateway, eval platform and more.
+- **Answers, not just questions.** 242 questions with a direct answer, the mechanism/trade-offs, and a follow-up an interviewer would actually ask.
+- **System design included.** 14 full scenarios: enterprise RAG, coding agent, deep research, customer service, browser agent, voice agent, memory, gateway, eval platform, AI SRE and CRM.
 - **Hands-on.** 12 coding challenges with runnable Python: attention, KV cache, sampling, BPE, LoRA, ReAct, BM25, RRF, DAG scheduling.
 - **Fresh.** Star counts refresh weekly via GitHub Actions; link checks run on a schedule.
 
@@ -47,7 +47,7 @@ A study guide for LLM / Agent / AI Infra interviews, built from the best public 
 | If you have… | Do this | Outcome |
 |---|---|---|
 | **1 hour** | Read the [Cheat Sheet](docs/cheat-sheet.md) + 10 questions from [Agent basics](docs/questions/02-agent-foundations.md) | Survive a screening call |
-| **1 day** | [30 must-know questions](docs/question-bank.md#30-道必背按优先级) + 3 system designs | Cover 80% of a first technical round |
+| **1 day** | [36 must-know questions](docs/question-bank.md#must-know) + 3 system designs | Cover 80% of a first technical round |
 | **7 days** | [7-day sprint](docs/roadmap.md#7-天冲刺) | End-to-end interview prep |
 | **30 days** | [30-day plan](docs/roadmap.md#30-天系统准备) + one [portfolio project](docs/projects.md) | Ready for applied-agent / LLM roles |
 | **90 days** | [90-day portfolio](docs/roadmap.md#90-天作品集) + paper reproductions | Competitive for senior / research roles |
@@ -78,7 +78,7 @@ If an interviewer asks “when should you *not* use an agent?”, answer: when t
 
 ## Question bank
 
-13 chapters, 172 questions, Chinese answers with English terminology. Click a chapter to start.
+16 chapters, 242 questions, Chinese answers with English terminology. Click a chapter to start.
 
 | # | Chapter | Qs | What it covers |
 |---|---|---:|---|
@@ -93,10 +93,13 @@ If an interviewer asks “when should you *not* use an agent?”, answer: when t
 | 09 | [Inference & serving](docs/questions/09-inference-and-serving.md) | 15 | Prefill/decode, PagedAttention, quantization, capacity planning |
 | 10 | [Evaluation & observability](docs/questions/10-evaluation-and-observability.md) | 14 | LLM judge, pass@k, tracing, CI gates, incident debugging |
 | 11 | [Safety & security](docs/questions/11-safety-and-security.md) | 14 | Prompt injection, OWASP LLM Top 10, sandboxing, red teaming |
-| 12 | [System design](docs/questions/12-system-design.md) | 12 | Enterprise RAG, coding agent, deep research, voice, platform |
+| 12 | [System design](docs/questions/12-system-design.md) | 14 | Enterprise RAG, coding agent, deep research, voice, platform, AI SRE, CRM |
 | 13 | [Coding challenges](docs/questions/13-coding-challenges.md) | 12 | Attention, KV cache, sampling, BPE, LoRA, ReAct, BM25, RRF |
+| 14 | [Multimodal & voice agents](docs/questions/14-multimodal-and-voice-agents.md) | 20 | Image/video tokens, GUI grounding, voice latency, VLA, multimodal safety |
+| 15 | [Product, data & business](docs/questions/15-agent-product-and-data.md) | 20 | Scenario selection, ROI, data flywheel, A/B, pricing, go-to-market |
+| 16 | [Advanced rapid-fire](docs/questions/16-advanced-rapid-fire.md) | 30 | Failure modes, stop conditions, caching, routing, rollback, incident review |
 
-**Also:** [30 must-know questions](docs/question-bank.md#30-道必背按优先级) · [Learning roadmap](docs/roadmap.md) · [Interview loop & frameworks](docs/interview-loop.md) · [64 papers](docs/papers.md) · [12 portfolio projects](docs/projects.md)
+**Also:** [36 must-know questions](docs/question-bank.md#must-know) · [Learning roadmap](docs/roadmap.md) · [Interview loop & frameworks](docs/interview-loop.md) · [64 papers](docs/papers.md) · [12 portfolio projects](docs/projects.md)
 
 ---
 
@@ -191,6 +194,8 @@ Each scenario includes requirements, architecture, data model, trade-offs, failu
 10. [Evaluation & observability platform](docs/questions/12-system-design.md)
 11. [Multi-agent software team](docs/questions/12-system-design.md)
 12. [Multimodal document RAG](docs/questions/12-system-design.md)
+13. [AI SRE / ops agent](docs/questions/12-system-design.md)
+14. [Sales / CRM agent](docs/questions/12-system-design.md)
 
 ---
 
@@ -217,3 +222,7 @@ If this saved you time, please ⭐ the repo. It helps more candidates find it.
 ## Acknowledgements
 
 This is a curated index; all rights belong to the original authors. Star counts are fetched from the GitHub API and refreshed weekly. Thanks to every maintainer whose work is listed here.
+
+
+
+
