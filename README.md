@@ -46,6 +46,12 @@
 | Stale link dumps | Weekly star refresh + scheduled link checks |
 | English-only or Chinese-only | English · 简体中文 · 日本語 |
 
+## Who it's for
+
+- **Candidates** preparing for Agent / LLM / AI Infra interviews.
+- **Interviewers** who need a structured question bank, follow-ups and a grading rubric.
+- **Teams** building agents who want a shared vocabulary and a production checklist.
+
 ## Why this repo hits different
 
 - **One repo instead of 100 tabs.** A structured path from “what is an agent” to system design and coding rounds.
