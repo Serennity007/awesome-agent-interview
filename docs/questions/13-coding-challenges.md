@@ -71,6 +71,7 @@ def sample(logits, k=50, p=0.9, temperature=1.0):
     logits = logits / max(temperature, 1e-6)
 
     if k is not None and k > 0:
+        k = min(k, logits.numel())
         kth = torch.topk(logits, k).values[-1]
         logits = logits.masked_fill(logits < kth, float("-inf"))
 
@@ -169,11 +170,12 @@ class LoRALinear(nn.Module):
 ```python
 import json
 from dataclasses import dataclass
+from typing import Callable
 
 @dataclass
 class Tool:
     name: str
-    fn: callable
+    fn: Callable
     schema: dict
 
 class Agent:

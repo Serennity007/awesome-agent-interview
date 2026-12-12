@@ -32,6 +32,14 @@ A study guide for LLM / Agent / AI Infra interviews, built from the best public 
 
 > The “6.4M combined stars” is the sum of the listed repositories, not a quality score. A 600-star repo with great explanations can be more useful than a 60k-star link collection.
 
+## How we curate
+
+- **Relevance:** does it teach something an Agent / LLM interviewer actually probes?
+- **Substance:** docs, examples and maintained code — not just a landing page.
+- **Coverage:** interview banks, foundations, frameworks, RAG, memory, tools, training, inference, evaluation and safety.
+- **No pay-to-play:** no affiliate links, no paid placement.
+- **Stars are a signal, not the ranking.** A 600-star repo with clear explanations can beat a 60k-star link dump.
+
 ---
 
 ## Start here
