@@ -4,6 +4,8 @@
 
 # Awesome Agent Interview
 
+### Stop memorizing. Start passing.
+
 `Agent 八股文 · LLM 面试知识库 · Agent interview handbook`
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -11,19 +13,43 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-8b5cf6?style=flat-square)](LICENSE)
 [![Questions](https://img.shields.io/badge/questions-242-00d4ff?style=flat-square)](docs/question-bank.md)
 [![Repos](https://img.shields.io/badge/curated_repos-162-00d4ff?style=flat-square)](docs/repo-index.md)
+[![Papers](https://img.shields.io/badge/papers-64-7c5cff?style=flat-square)](docs/papers.md)
+[![Designs](https://img.shields.io/badge/system_designs-14-7c5cff?style=flat-square)](docs/questions/12-system-design.md)
 [![Stars](https://img.shields.io/github/stars/Serennity007/awesome-agent-interview?style=flat-square&color=00d4ff)](https://github.com/Serennity007/awesome-agent-interview/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/Serennity007/awesome-agent-interview?style=flat-square&color=8b5cf6)](https://github.com/Serennity007/awesome-agent-interview/commits/main)
 
+> **100 tabs open. Interview in three days. One repo.**
+>
+> 242 questions with answers and follow-ups, 162 hand-picked repositories, 64 papers and 14 system designs — plus a 7-day sprint, a 30-day plan and 36 must-know questions.
+
 **242 interview questions · 162 curated repositories · 6.4M combined stars · 64 papers · 14 system designs.**
 
-A study guide for LLM / Agent / AI Infra interviews, built from the best public resources on GitHub — with Chinese answers, follow-up questions, and a curated map of what to read next.
+[**Start in 60 seconds**](#start-here) · [**Question bank**](docs/question-bank.md) · [**Repository index**](docs/repo-index.md) · [**Papers**](docs/papers.md) · [**Searchable site**](https://serennity007.github.io/awesome-agent-interview/)
 
-[**Start here**](#start-here) · [**Question bank**](docs/question-bank.md) · [**Repository index**](docs/repo-index.md) · [**Papers**](docs/papers.md) · [**Searchable site**](https://serennity007.github.io/awesome-agent-interview/)
+**No login. No paywall. No 100-tab chaos.**
 
 ---
 
-## Why this repo
+## 🔥 What's new · December 2026
 
+- **+70 questions** across three new chapters: multimodal/voice, product/data, and advanced rapid-fire.
+- **+2 system designs**: AI SRE / ops agent and sales / CRM agent.
+- **Now 242 questions · 16 chapters · 14 system designs.**
+- **36 must-know shortlist** with a stable [`#must-know`](docs/question-bank.md#must-know) anchor.
+
+## Before / after
+
+| Before | After |
+|---|---|
+| 100 tabs, no reading order | One roadmap: 1 hour → 7 days → 30 days |
+| Question lists with no answers | Answer + mechanism + trade-off + follow-up |
+| “I think I know it” | 14 system designs + 12 coding tasks |
+| Stale link dumps | Weekly star refresh + scheduled link checks |
+| English-only or Chinese-only | English · 简体中文 · 日本語 |
+
+## Why this repo hits different
+
+- **One repo instead of 100 tabs.** A structured path from “what is an agent” to system design and coding rounds.
 - **Not another link dump.** Every repository has a Chinese note explaining what it is and why an interview candidate should read it.
 - **Answers, not just questions.** 242 questions with a direct answer, the mechanism/trade-offs, and a follow-up an interviewer would actually ask.
 - **System design included.** 14 full scenarios: enterprise RAG, coding agent, deep research, customer service, browser agent, voice agent, memory, gateway, eval platform, AI SRE and CRM.
@@ -31,6 +57,8 @@ A study guide for LLM / Agent / AI Infra interviews, built from the best public 
 - **Fresh.** Star counts refresh weekly via GitHub Actions; link checks run on a schedule.
 
 > The “6.4M combined stars” is the sum of the listed repositories, not a quality score. A 600-star repo with great explanations can be more useful than a 60k-star link collection.
+
+**If this saves you a weekend of tab-hopping, [star the repo](https://github.com/Serennity007/awesome-agent-interview/stargazers).** It is the simplest signal that helps more candidates find it.
 
 ## How we curate
 
@@ -209,6 +237,17 @@ Each scenario includes requirements, architecture, data model, trade-offs, failu
 
 ---
 
+## ⭐ Star this repo if…
+
+- You have an Agent / LLM / AI Infra interview coming up.
+- You are tired of 100 tabs, dead links and question lists with no answers.
+- You want one place for questions, repos, papers and system designs.
+- You want it to keep getting better.
+
+**Star it, then open the [36 must-know questions](docs/question-bank.md#must-know).** That is the fastest path from “I read a lot” to “I can answer.”
+
+---
+
 ## Contributing
 
 PRs are welcome — one repository or one question per PR. Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
@@ -222,6 +261,7 @@ If this saved you time, please ⭐ the repo. It helps more candidates find it.
 ## Acknowledgements
 
 This is a curated index; all rights belong to the original authors. Star counts are fetched from the GitHub API and refreshed weekly. Thanks to every maintainer whose work is listed here.
+
 
 
 

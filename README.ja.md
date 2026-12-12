@@ -4,14 +4,22 @@
 
 # Awesome Agent Interview
 
-`Agent 面接対策 · LLM インタビュー知識ベース`
+### 面接 3 日前に、これ 1 つ。
+
+`Agent 面接対策 · LLM 知識ベース`
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-22c55e?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-8b5cf6?style=flat-square)](LICENSE)
 [![Questions](https://img.shields.io/badge/questions-242-00d4ff?style=flat-square)](docs/question-bank.md)
 [![Repos](https://img.shields.io/badge/repos-162-00d4ff?style=flat-square)](docs/repo-index.md)
+[![Papers](https://img.shields.io/badge/papers-64-7c5cff?style=flat-square)](docs/papers.md)
+[![Designs](https://img.shields.io/badge/system_designs-14-7c5cff?style=flat-square)](docs/questions/12-system-design.md)
 [![Stars](https://img.shields.io/github/stars/Serennity007/awesome-agent-interview?style=flat-square&color=00d4ff)](https://github.com/Serennity007/awesome-agent-interview/stargazers)
+
+> **100 タブ → 1 リポジトリ。**
+>
+> 242 問（解答・追加質問つき）、162 リポジトリ、64 論文、14 システム設計。7 日間スプリント、30 日プラン、36 の必ず覚える質問も。
 
 **242 問 · 162 リポジトリ · 合計 637 万 Star · 64 論文 · 14 システム設計。**
 
@@ -19,17 +27,39 @@ LLM / Agent / AI Infra の面接対策として、GitHub 上の優れた公開�
 
 [**はじめに**](#はじめに) · [**質問バンク**](docs/question-bank.md) · [**リポジトリ一覧**](docs/repo-index.md) · [**論文**](docs/papers.md) · [**検索サイト**](https://serennity007.github.io/awesome-agent-interview/)
 
+**ログイン不要 · 課金なし · 100 タブ不要。**
+
 ---
+
+## 🔥 2026-12 更新
+
+- **+70 問**：マルチモーダル/音声、プロダクト/データ、上級 30 問。
+- **+2 システム設計**：AI SRE / 運用 Agent、営業 / CRM Agent。
+- **現在：242 問 · 16 章 · 14 システム設計。**
+- **36 の必ず覚える質問**、固定アンカー [`#must-know`](docs/question-bank.md#must-know)。
+
+## Before / After
+
+| Before | After |
+|---|---|
+| 100 タブ、読む順番が不明 | 1 時間 → 7 日 → 30 日のロードマップ |
+| 問題だけ、解答なし | 解答 + 仕組み + トレードオフ + 追加質問 |
+| 「たぶん分かっている」 | 14 システム設計 + 12 コーディング課題 |
+| リンク切れ、古い情報 | 週次 Star 更新 + リンク検査 |
+| 英語のみ / 中国語のみ | 中文 · English · 日本語 |
 
 ## このリポジトリの特徴
 
+- **100 タブを 1 リポジトリに。** 「Agent とは」からシステム設計、コーディングまで一本道。
 - **リンク集ではありません。** 各リポジトリに「何か」「なぜ面接で重要なのか」を中国語で説明。
 - **解答と追加質問つき。** 242 問を「一言の答え → 仕組み/トレードオフ → 追加質問」で構成。
-- **システム設計 14 問。** 企業 RAG、Coding Agent、Deep Research、カスタマーサポート、ブラウザ、音声、メモリ、ゲートウェイ、評価基盤など。
+- **システム設計 14 問。** 企業 RAG、Coding Agent、Deep Research、カスタマーサポート、ブラウザ、音声、メモリ、ゲートウェイ、評価基盤、AI SRE、CRM。
 - **手を動かす。** Attention、KV Cache、サンプリング、BPE、LoRA、ReAct、BM25、RRF、DAG スケジューラの Python 実装。
 - **自動更新。** GitHub Actions が週次で Star 数を更新し、リンク切れをチェック。
 
 > 「合計 637 万 Star」は掲載リポジトリの合計であり、品質ランキングではありません。600 Star でも説明が優れたリポジトリの方が、6 万 Star のリンク集より役立つことがあります。
+
+**週末が 1 つ節約できたら、[⭐ をお願いします](https://github.com/Serennity007/awesome-agent-interview/stargazers)。** 多くの候補者に届くための最も分かりやすい指標です。
 
 ## 選定基準
 
@@ -171,9 +201,20 @@ while not done:
 
 ## システム設計 14 問
 
-企業 RAG、Coding Agent、Deep Research、カスタマーサポート、マルチテナント Agent 基盤、ブラウザ Agent、音声 Agent、メモリ、LLM Gateway、評価基盤、マルチ Agent 開発チーム、マルチモーダル文書 RAG。
+企業 RAG、Coding Agent、Deep Research、カスタマーサポート、マルチテナント Agent 基盤、ブラウザ Agent、音声 Agent、メモリ、LLM Gateway、評価基盤、マルチ Agent 開発チーム、マルチモーダル文書 RAG、AI SRE、CRM。
 
 [**設計テンプレートと 14 問 →**](docs/questions/12-system-design.md)
+
+---
+
+## ⭐ Star をお願いするとき
+
+- Agent / LLM / AI Infra の面接が近い。
+- 100 タブ、リンク切れ、解答なしの問題集に疲れた。
+- 問題・リポジトリ・論文・システム設計を 1 か所で見たい。
+- このリポジトリを育てたい。
+
+**まず Star、次に [36 の必ず覚える質問](docs/question-bank.md#must-know)。** これが「読んだ」から「答えられる」への最短ルートです。
 
 ---
 
@@ -191,6 +232,7 @@ while not done:
 ## 謝辞
 
 本リポジトリはキュレーションであり、著作権は各原作者に帰属します。Star 数は GitHub API から取得し、週次で更新しています。
+
 
 
 

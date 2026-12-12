@@ -240,6 +240,15 @@ main {
   margin-top: 30px;
 }
 
+.hero-note {
+  margin: 14px 0 0;
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
 .btn {
   display: inline-flex;
   align-items: center;

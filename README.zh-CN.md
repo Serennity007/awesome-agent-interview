@@ -4,6 +4,8 @@
 
 # Awesome Agent Interview
 
+### 别再收藏 100 个链接了。面试前，看这一份。
+
 `Agent 八股文 · LLM 面试知识库`
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -11,26 +13,51 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-8b5cf6?style=flat-square)](LICENSE)
 [![Questions](https://img.shields.io/badge/题目-242-00d4ff?style=flat-square)](docs/question-bank.md)
 [![Repos](https://img.shields.io/badge/精选仓库-162-00d4ff?style=flat-square)](docs/repo-index.md)
+[![Papers](https://img.shields.io/badge/论文-64-7c5cff?style=flat-square)](docs/papers.md)
+[![Designs](https://img.shields.io/badge/系统设计-14-7c5cff?style=flat-square)](docs/questions/12-system-design.md)
 [![Stars](https://img.shields.io/github/stars/Serennity007/awesome-agent-interview?style=flat-square&color=00d4ff)](https://github.com/Serennity007/awesome-agent-interview/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/Serennity007/awesome-agent-interview?style=flat-square&color=8b5cf6)](https://github.com/Serennity007/awesome-agent-interview/commits/main)
 
+> **100 个标签页，3 天后面试，1 个仓库。**
+>
+> 242 道题（答案 + 追问）、162 个精选仓库、64 篇论文、14 道系统设计。外加 7 天冲刺、30 天计划和 36 道必背。
+
 **242 道面试题 · 162 个精选仓库 · 637 万 Star · 64 篇论文 · 14 道系统设计。**
 
-一份可以直接拿来复习的 Agent / LLM 面试八股：题目、答案、追问、论文、项目和仓库地图都在这里。
+[**60 秒开始**](#从这里开始) · [**题库**](docs/question-bank.md) · [**仓库索引**](docs/repo-index.md) · [**论文**](docs/papers.md) · [**在线搜索**](https://serennity007.github.io/awesome-agent-interview/)
 
-[**从这里开始**](#从这里开始) · [**题库**](docs/question-bank.md) · [**仓库索引**](docs/repo-index.md) · [**论文**](docs/papers.md) · [**在线搜索**](https://serennity007.github.io/awesome-agent-interview/)
+**无登录 · 无付费 · 无 100 个标签页。**
 
 ---
 
-## 为什么是这个仓库
+## 🔥 2026-12 更新
 
+- **+70 道题**：多模态/语音、产品/数据、进阶 30 题。
+- **+2 道系统设计**：AI SRE / 运维 Agent、销售 / CRM Agent。
+- **现在：242 道题 · 16 章 · 14 道系统设计。**
+- **36 道必背清单**，固定锚点 [`#must-know`](docs/question-bank.md#must-know)。
+
+## 之前 / 之后
+
+| 之前 | 现在 |
+|---|---|
+| 100 个标签页，不知道从哪看 | 一条路线：1 小时 → 7 天 → 30 天 |
+| 只有题目，没有答案 | 答案 + 机制 + 取舍 + 追问 |
+| “我大概知道” | 14 道系统设计 + 12 道手撕代码 |
+| 收藏夹吃灰、链接失效 | 每周刷新 Star、定期检查链接 |
+| 只有英文或只有中文 | 中文 · English · 日本語 |
+
+## 为什么这个仓库值得 star
+
+- **一个仓库，替代 100 个标签页。** 从“什么是 Agent”到系统设计、手撕代码，一条线走完。
 - **不是链接堆。** 每个仓库都有一句中文说明：它是什么、面试为什么要看。
 - **有答案，也有追问。** 242 道题按“一句话答案 → 机制/取舍 → 追问”组织，而不是只列问题。
-- **系统设计齐全。** 企业 RAG、Coding Agent、Deep Research、客服、浏览器、语音、记忆、网关、评测平台等 14 个场景。
-- **能手撕。** Attention、KV Cache、采样、BPE、LoRA、ReAct、BM25、RRF、DAG 调度都有可运行代码。
-- **持续更新。** GitHub Actions 每周刷新 Star、定期检查链接；所有数据在 [`data/repos.json`](data/repos.json)。
+- **系统设计 + 手撕代码。** 14 个场景 + 12 道可运行 Python，覆盖面试的完整链路。
+- **三语 + 持续更新。** 中文、英文、日文入口；GitHub Actions 每周刷新 Star、检查链接。
 
 > “637 万 Star”是收录仓库的 Star 总和，不代表质量排名。一个 600 Star 但讲得清楚的仓库，可能比 6 万 Star 的链接合集更有用。
+
+**如果它帮你省了一个周末，点个 ⭐。** Star 是最直接让更多求职者看到它的方式。
 
 ## 收录标准
 
@@ -235,6 +262,17 @@ while not done:
 
 ---
 
+## ⭐ 什么时候该点 star
+
+- 你最近要面 Agent / LLM / AI Infra。
+- 你受够了 100 个标签页、失效链接、只有题目没有答案。
+- 你想在一个地方看完题、仓库、论文和系统设计。
+- 你希望它继续更新。
+
+**先点 star，再打开 [36 道必背](docs/question-bank.md#must-know)。** 这是从“看过很多”到“答得出来”的最短路径。
+
+---
+
 ## 贡献
 
 欢迎 PR：一个仓库或一道题一个 PR。先读 [CONTRIBUTING.md](CONTRIBUTING.md)。
@@ -248,6 +286,7 @@ while not done:
 ## 致谢
 
 本仓库是索引/整理，版权归原作者所有。Star 数来自 GitHub API，每周刷新。感谢所有被收录仓库的维护者。
+
 
 
 
