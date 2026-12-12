@@ -7,6 +7,9 @@ on:
       - "site/**"
       - "data/repos.json"
       - ".github/workflows/pages.yml"
+  workflow_run:
+    workflows: ["Update repository stars"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
